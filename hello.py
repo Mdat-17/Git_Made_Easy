@@ -1,0 +1,1 @@
+print("Dev B đã tạo ra file mới !")
