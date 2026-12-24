@@ -1,2 +1,5 @@
 #bỏ qua file .log
 *.log
+
+#bỏ qua file .env
+.env
