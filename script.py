@@ -1,1 +1,1 @@
-print('Đây là phía thư mục Clone!!!')
+print("Dev A vừa update code của Dev B")
